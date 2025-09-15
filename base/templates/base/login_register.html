@@ -1,0 +1,20 @@
+{% extends 'main.html' %}
+
+{% block content %}
+
+<div>
+    <form method="GET" action="">
+        {% csrf_token %}
+        <label for="username">username:</label>
+        <input type="text" name="username"  placeholder="username">
+
+        <label for="password">Password:</label>
+        <input type="password" name="password"  placeholder="password">
+
+        <input type="submit" value="login">
+
+    </form>
+</div>
+
+
+{% endblock %}
